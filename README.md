@@ -6,9 +6,10 @@ A comprehensive MATLAB/Simulink project demonstrating the kinematic modeling, tr
 > This README provides a visual summary of the simulation results and system architecture. For in-depth mathematical derivations, Denavit-Hartenberg (D-H) parameter calculations, and detailed theoretical analysis, please refer to the **[5DOF_Robotic_Arm_Project_Documentation.pdf](5DOF_Robotic_Arm_Project_Documentation.pdf)** included in this repository.
 
 ## Simulation Demonstration
-Watch the system in action:<img width="1373" height="496" alt="image44" src="https://github.com/user-attachments/assets/d022b7e6-d341-4814-8c61-3c4ad685db00" />
+Watch the system in action:
 
-**[Click Here to Watch the Simulation Video]([BURAYA YOUTUBE LİNKİNİ YAPIŞTIR])**
+**[Click Here to Watch the Simulation Video]**
+
 
 ## Key Features
 *   **Custom Graphical User Interface (GUI):** Developed using MATLAB App Designer (`.mlapp`) to allow users to input target Cartesian coordinates (X, Y, Z) and desired motion duration effortlessly.
@@ -21,11 +22,11 @@ Watch the system in action:<img width="1373" height="496" alt="image44" src="htt
 Below is a visual summary of the system architecture and the resulting motion control graphs.
 
 ### 1. Control Architecture
-![Simulink Architecture](fig1.png)
+![Simulink Architecture]<img width="772" height="484" alt="image40" src="https://github.com/user-attachments/assets/e6c25814-ab9a-4fe2-bacd-a841e0633c8e" />
 The MATLAB/Simulink architecture where calculated target angle values from the kinematic control algorithms are directly transferred to the Simscape Multibody revolute joint inputs.
 
 ### 2. 3D Kinematic Validation
-![Simscape 3D View](fig2.png)
+![Simscape 3D View]<img width="1373" height="496" alt="image44" src="https://github.com/user-attachments/assets/d022b7e6-d341-4814-8c61-3c4ad685db00" />
 The solid model successfully transitioning to the desired spatial target. The inverse kinematics block ensures the robot maintains an "Elbow-up" posture jerk-free.
 
 ### 3. Joint Angle Trajectories (S-Curve)
