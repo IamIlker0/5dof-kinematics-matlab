@@ -22,11 +22,17 @@ Watch the system in action:
 Below is a visual summary of the system architecture and the resulting motion control graphs.
 
 ### 1. Control Architecture
-![Simulink Architecture]<img width="772" height="484" alt="image40" src="https://github.com/user-attachments/assets/e6c25814-ab9a-4fe2-bacd-a841e0633c8e" />
+
+
+<img width="1373" height="496" alt="image44" src="https://github.com/user-attachments/assets/d022b7e6-d341-4814-8c61-3c4ad685db00" />
+
 The MATLAB/Simulink architecture where calculated target angle values from the kinematic control algorithms are directly transferred to the Simscape Multibody revolute joint inputs.
 
+
 ### 2. 3D Kinematic Validation
-![Simscape 3D View]<img width="1373" height="496" alt="image44" src="https://github.com/user-attachments/assets/d022b7e6-d341-4814-8c61-3c4ad685db00" />
+
+<img width="772" height="484" alt="image40" src="https://github.com/user-attachments/assets/e6c25814-ab9a-4fe2-bacd-a841e0633c8e" />
+
 The solid model successfully transitioning to the desired spatial target. The inverse kinematics block ensures the robot maintains an "Elbow-up" posture jerk-free.
 
 ### 3. Joint Angle Trajectories (S-Curve)
