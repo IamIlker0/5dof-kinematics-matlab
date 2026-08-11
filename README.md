@@ -36,11 +36,17 @@ The MATLAB/Simulink architecture where calculated target angle values from the k
 The solid model successfully transitioning to the desired spatial target. The inverse kinematics block ensures the robot maintains an "Elbow-up" posture jerk-free.
 
 ### 3. Joint Angle Trajectories (S-Curve)
-![Joint Angles](fig3.png)
+
+<img width="702" height="629" alt="image41" src="https://github.com/user-attachments/assets/3f02683c-7c0c-4ed4-a542-6634268b987f" />
+
+
 Time variation graph of motor joint angles (θ1, θ2, θ3, θ4, θ5) during a 5-second motion. The smooth "S" form confirms zero acceleration at the start and stop regions, preventing sharp turns (jerk).
 
 ### 4. End-Effector Cartesian Path
-![Cartesian Position](fig4.png)
+
+<img width="702" height="629" alt="image42" src="https://github.com/user-attachments/assets/a329e263-f15c-4f81-b2b5-181ad4afe1bd" />
+
+
 Time variation graph of the end-effector's position in Cartesian Space (X, Y, Z). This graph verifies the success of the 5th-degree polynomial trajectory planning by minimizing instantaneous loads on the mechanical system.
 
 ## Tech Stack & Tools
